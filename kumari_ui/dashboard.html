@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Kumari Cinemas</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">KC</div>
+    <div>
+      <strong>Kumari Cinemas</strong>
+      <small>Movie Ticketing Admin</small>
+    </div>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Main</div>
+    <a class="nav-link" data-nav href="dashboard.html">Dashboard</a>
+    <a class="nav-link" data-nav href="users.html">Users</a>
+    <a class="nav-link" data-nav href="movies.html">Movies</a>
+    <a class="nav-link" data-nav href="theatercityhall.html">TheaterCityHall</a>
+    <a class="nav-link" data-nav href="showtimes.html">Showtimes</a>
+    <a class="nav-link" data-nav href="tickets.html">Tickets</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Operations</div>
+    <a class="nav-link" data-nav href="bookings.html">Bookings</a>
+    <a class="nav-link" data-nav href="pricing.html">Pricing</a>
+    <a class="nav-link" data-nav href="cancellations.html">Cancellations</a>
+    <a class="nav-link" data-nav href="reports.html">Reports</a>
+  </div>
+</aside>
+    <main class="main">
+      <div class="topbar">
+      <div>
+        <h1>Dashboard</h1>
+        <p>Central overview of bookings, shows, and ticket activity.</p>
+      </div>
+      <div class="searchbar"><span>🔎</span><input placeholder="Search anything..."></div>
+      <div class="topbar-actions">
+        <button class="icon-btn">🔔</button>
+        <div class="profile">
+          <div class="avatar">NB</div>
+          <div>
+            <strong>Admin</strong>
+            <div class="muted" style="font-size:12px">System Manager</div>
+          </div>
+        </div>
+      </div>
+    </div>
+      <section class="grid-4">
+  <div class="card metric-card"><h3>Total Users</h3><div class="value">1,248</div><div class="trend">▲ 12% from last month</div></div>
+  <div class="card metric-card"><h3>Total Movies</h3><div class="value">36</div><div class="trend">8 active now</div></div>
+  <div class="card metric-card"><h3>Total Shows</h3><div class="value">128</div><div class="trend">22 today</div></div>
+  <div class="card metric-card"><h3>Paid Tickets</h3><div class="value">4,920</div><div class="trend">▲ Strong weekend sales</div></div>
+</section>
+<section class="grid-3" style="margin-top:18px;">
+  <div class="card metric-card"><h3>Cancelled Tickets</h3><div class="value">82</div><div class="trend">Auto-cancel tracked</div></div>
+  <div class="card metric-card"><h3>Total Theatres</h3><div class="value">6</div><div class="trend">Across Nepal</div></div>
+  <div class="card metric-card"><h3>Total Halls</h3><div class="value">18</div><div class="trend">Premium + standard mix</div></div>
+</section>
+<section class="grid-2" style="margin-top:18px;">
+  <div class="card">
+    <div class="section-header"><h2>Recent Bookings</h2><button class="btn secondary">View all</button></div>
+    <table>
+      <thead><tr><th>Booking ID</th><th>User</th><th>Movie</th><th>Status</th><th>Amount</th></tr></thead>
+      <tbody>
+        <tr><td>BKG-1001</td><td>Pratibha Gurung</td><td>Avatar: Fire and Ash</td><td><span class="badge success">Paid</span></td><td>NPR 1,260</td></tr>
+        <tr><td>BKG-1002</td><td>Ayush Shah</td><td>Dune: Part Two</td><td><span class="badge warning">Pending</span></td><td>NPR 840</td></tr>
+        <tr><td>BKG-1003</td><td>Sujata Rai</td><td>Interstellar</td><td><span class="badge danger">Cancelled</span></td><td>NPR 420</td></tr>
+        <tr><td>BKG-1004</td><td>Nima Tamang</td><td>Oppenheimer</td><td><span class="badge success">Paid</span></td><td>NPR 1,050</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <div class="section-header"><h2>Today's Shows</h2><button class="btn secondary">Schedule</button></div>
+    <table>
+      <thead><tr><th>Show</th><th>Hall</th><th>Time</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Avatar: Fire and Ash</td><td>Labim Hall 1</td><td>10:00 AM</td><td><span class="badge info">Open</span></td></tr>
+        <tr><td>Dune: Part Two</td><td>Pokhara Hall 2</td><td>1:30 PM</td><td><span class="badge success">Selling Fast</span></td></tr>
+        <tr><td>Interstellar</td><td>Biratnagar Hall 1</td><td>4:45 PM</td><td><span class="badge warning">Limited</span></td></tr>
+        <tr><td>Oppenheimer</td><td>Labim Hall 3</td><td>7:15 PM</td><td><span class="badge info">Open</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="card" style="margin-top:18px;">
+  <div class="section-header"><h2>Occupancy Overview</h2><div class="muted">Top performing halls this week</div></div>
+  <div class="chart">
+    <div class="bar-group"><div class="bar" style="height:84%"></div><p>Labim H1<br><strong>84%</strong></p></div>
+    <div class="bar-group"><div class="bar" style="height:76%"></div><p>Pokhara H2<br><strong>76%</strong></p></div>
+    <div class="bar-group"><div class="bar" style="height:68%"></div><p>Biratnagar H1<br><strong>68%</strong></p></div>
+    <div class="bar-group"><div class="bar" style="height:59%"></div><p>Bhaktapur H1<br><strong>59%</strong></p></div>
+  </div>
+</section>
+    </main>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports - Kumari Cinemas</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">KC</div>
+    <div>
+      <strong>Kumari Cinemas</strong>
+      <small>Movie Ticketing Admin</small>
+    </div>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Main</div>
+    <a class="nav-link" data-nav href="dashboard.html">Dashboard</a>
+    <a class="nav-link" data-nav href="users.html">Users</a>
+    <a class="nav-link" data-nav href="movies.html">Movies</a>
+    <a class="nav-link" data-nav href="theatercityhall.html">TheaterCityHall</a>
+    <a class="nav-link" data-nav href="showtimes.html">Showtimes</a>
+    <a class="nav-link" data-nav href="tickets.html">Tickets</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Operations</div>
+    <a class="nav-link" data-nav href="bookings.html">Bookings</a>
+    <a class="nav-link" data-nav href="pricing.html">Pricing</a>
+    <a class="nav-link" data-nav href="cancellations.html">Cancellations</a>
+    <a class="nav-link" data-nav href="reports.html">Reports</a>
+  </div>
+</aside>
+    <main class="main">
+      <div class="topbar">
+      <div>
+        <h1>Reports</h1>
+        <p>Query-style reporting pages required by the coursework.</p>
+      </div>
+      <div class="searchbar"><span>🔎</span><input placeholder="Search anything..."></div>
+      <div class="topbar-actions">
+        <button class="icon-btn">🔔</button>
+        <div class="profile">
+          <div class="avatar">NB</div>
+          <div>
+            <strong>Admin</strong>
+            <div class="muted" style="font-size:12px">System Manager</div>
+          </div>
+        </div>
+      </div>
+    </div>
+      <section class="grid-3">
+  <div class="card metric-card"><h3>Top Movie</h3><div class="value">Avatar</div><div class="trend">Highest paid occupancy</div></div>
+  <div class="card metric-card"><h3>6-Month Tickets</h3><div class="value">2,481</div><div class="trend">Across all users</div></div>
+  <div class="card metric-card"><h3>Avg Occupancy</h3><div class="value">71%</div><div class="trend">Paid tickets only</div></div>
+</section>
+<section class="card" style="margin-top:18px;">
+  <div class="section-header"><h2>User Ticket Report</h2><div class="actions"><button class="btn primary">Search</button><button class="btn secondary">Reset</button><button class="btn success">Print</button></div></div>
+  <div class="filter-bar" style="margin-bottom:16px;"><select><option>Select User</option></select><input type="date"><input type="date"></div>
+  <div class="card" style="background:#f8fafc; box-shadow:none; margin-bottom:16px;"><strong>Pratibha Gurung</strong><div class="muted">Pokhara • 9812345678 • pratibha@gmail.com</div></div>
+  <table>
+    <thead><tr><th>Ticket ID</th><th>Booking ID</th><th>Movie</th><th>Theatre</th><th>Hall</th><th>Show Date</th><th>Seat</th><th>Payment</th><th>Status</th></tr></thead>
+    <tbody><tr><td>TIC-9001</td><td>BKG-1001</td><td>Avatar</td><td>Labim</td><td>Hall 1</td><td>2025-12-21</td><td>A7</td><td><span class="badge success">Paid</span></td><td><span class="badge info">Issued</span></td></tr></tbody>
+  </table>
+</section>
+<section class="grid-2" style="margin-top:18px;">
+  <div class="card">
+    <div class="section-header"><h2>TheaterCityHall Movie Report</h2><button class="btn secondary">Export PDF</button></div>
+    <div class="filter-bar" style="margin-bottom:16px;"><select><option>Select Theatre</option></select><select><option>Select Hall</option></select><input type="date"></div>
+    <table>
+      <thead><tr><th>Movie</th><th>Language</th><th>Genre</th><th>Hall</th><th>Show Date</th><th>Time</th><th>Price</th></tr></thead>
+      <tbody>
+        <tr><td>Avatar</td><td>English</td><td>Sci-Fi</td><td>Hall 1</td><td>2025-12-21</td><td>10:00 AM</td><td>NPR 420</td></tr>
+        <tr><td>Dune: Part Two</td><td>English</td><td>Sci-Fi</td><td>Hall 2</td><td>2025-12-21</td><td>1:30 PM</td><td>NPR 390</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="card">
+    <div class="section-header"><h2>Occupancy Performer Report</h2><button class="btn secondary">Download</button></div>
+    <div class="filter-bar" style="margin-bottom:16px;"><select><option>Select Movie</option></select><input type="date"><input type="date"></div>
+    <table>
+      <thead><tr><th>Rank</th><th>Theatre</th><th>Hall</th><th>Total Seats</th><th>Paid Tickets</th><th>Occupancy</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Labim</td><td>Hall 1</td><td>182</td><td>153</td><td><span class="badge success">84%</span></td></tr>
+        <tr><td>2</td><td>Pokhara Cineplex</td><td>Hall 2</td><td>231</td><td>176</td><td><span class="badge info">76%</span></td></tr>
+        <tr><td>3</td><td>Biratnagar</td><td>Hall 1</td><td>200</td><td>136</td><td><span class="badge warning">68%</span></td></tr>
+      </tbody>
+    </table>
+    <div class="chart">
+      <div class="bar-group"><div class="bar" style="height:84%"></div><p>Labim<br>84%</p></div>
+      <div class="bar-group"><div class="bar" style="height:76%"></div><p>Pokhara<br>76%</p></div>
+      <div class="bar-group"><div class="bar" style="height:68%"></div><p>Biratnagar<br>68%</p></div>
+    </div>
+  </div>
+</section>
+    </main>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

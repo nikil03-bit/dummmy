@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TheaterCityHall Details - Kumari Cinemas</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">KC</div>
+    <div>
+      <strong>Kumari Cinemas</strong>
+      <small>Movie Ticketing Admin</small>
+    </div>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Main</div>
+    <a class="nav-link" data-nav href="dashboard.html">Dashboard</a>
+    <a class="nav-link" data-nav href="users.html">Users</a>
+    <a class="nav-link" data-nav href="movies.html">Movies</a>
+    <a class="nav-link" data-nav href="theatercityhall.html">TheaterCityHall</a>
+    <a class="nav-link" data-nav href="showtimes.html">Showtimes</a>
+    <a class="nav-link" data-nav href="tickets.html">Tickets</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Operations</div>
+    <a class="nav-link" data-nav href="bookings.html">Bookings</a>
+    <a class="nav-link" data-nav href="pricing.html">Pricing</a>
+    <a class="nav-link" data-nav href="cancellations.html">Cancellations</a>
+    <a class="nav-link" data-nav href="reports.html">Reports</a>
+  </div>
+</aside>
+    <main class="main">
+      <div class="topbar">
+      <div>
+        <h1>TheaterCityHall Details</h1>
+        <p>Manage theatre branches, cities, and hall setup.</p>
+      </div>
+      <div class="searchbar"><span>🔎</span><input placeholder="Search anything..."></div>
+      <div class="topbar-actions">
+        <button class="icon-btn">🔔</button>
+        <div class="profile">
+          <div class="avatar">NB</div>
+          <div>
+            <strong>Admin</strong>
+            <div class="muted" style="font-size:12px">System Manager</div>
+          </div>
+        </div>
+      </div>
+    </div>
+      <section class="card">
+      <div class="section-header"><h2>TheaterCityHall Details Form</h2><div class="actions"><button class="btn primary">Add</button><button class="btn secondary">Update</button><button class="btn warning">Reset</button><button class="btn danger">Delete</button></div></div>
+      <div class="form-grid three"><div class="field"><label>Theatre ID</label><input placeholder="Enter theatre id"></div><div class="field"><label>Theatre Name</label><input placeholder="Enter theatre name"></div><div class="field"><label>City</label><input placeholder="Enter city"></div><div class="field"><label>Address</label><input placeholder="Enter address"></div><div class="field"><label>Hall ID</label><input placeholder="Enter hall id"></div><div class="field"><label>Hall Name / Number</label><input placeholder="Enter hall name / number"></div><div class="field"><label>Hall Capacity</label><input placeholder="Enter hall capacity"></div><div class="field"><label>Hall Type</label><input placeholder="Enter hall type"></div></div>
+    </section>
+    <section class="card" style="margin-top:18px;">
+      <div class="toolbar">
+        <div class="section-header" style="margin:0"><h2>TheaterCityHall Details List</h2></div>
+        <div class="filter-bar"><input placeholder="Filter by theatre"><input placeholder="Filter by city"><button class="btn primary">Search</button></div>
+      </div>
+      <table>
+        <thead><tr><th>Theatre ID</th><th>Theatre Name</th><th>City</th><th>Address</th><th>Hall ID</th><th>Hall Name</th><th>Capacity</th><th>Hall Type</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr><td>TH-01</td><td>Kumari Cinemas Labim</td><td>Lalitpur</td><td>Labim Mall</td><td>HAL-101</td><td>Hall 1</td><td>182</td><td>Premium</td><td><div class="table-actions"><button class="mini-btn">Edit</button><button class="mini-btn">Delete</button></div></td></tr>
+          <tr><td>TH-01</td><td>Kumari Cinemas Labim</td><td>Lalitpur</td><td>Labim Mall</td><td>HAL-101</td><td>Hall 1</td><td>182</td><td>Premium</td><td><div class="table-actions"><button class="mini-btn">Edit</button><button class="mini-btn">Delete</button></div></td></tr>
+          <tr><td>TH-01</td><td>Kumari Cinemas Labim</td><td>Lalitpur</td><td>Labim Mall</td><td>HAL-101</td><td>Hall 1</td><td>182</td><td>Premium</td><td><div class="table-actions"><button class="mini-btn">Edit</button><button class="mini-btn">Delete</button></div></td></tr>
+        </tbody>
+      </table>
+    </section>
+    </main>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

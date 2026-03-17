@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Management - Kumari Cinemas</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">KC</div>
+    <div>
+      <strong>Kumari Cinemas</strong>
+      <small>Movie Ticketing Admin</small>
+    </div>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Main</div>
+    <a class="nav-link" data-nav href="dashboard.html">Dashboard</a>
+    <a class="nav-link" data-nav href="users.html">Users</a>
+    <a class="nav-link" data-nav href="movies.html">Movies</a>
+    <a class="nav-link" data-nav href="theatercityhall.html">TheaterCityHall</a>
+    <a class="nav-link" data-nav href="showtimes.html">Showtimes</a>
+    <a class="nav-link" data-nav href="tickets.html">Tickets</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Operations</div>
+    <a class="nav-link" data-nav href="bookings.html">Bookings</a>
+    <a class="nav-link" data-nav href="pricing.html">Pricing</a>
+    <a class="nav-link" data-nav href="cancellations.html">Cancellations</a>
+    <a class="nav-link" data-nav href="reports.html">Reports</a>
+  </div>
+</aside>
+    <main class="main">
+      <div class="topbar">
+      <div>
+        <h1>Booking Management</h1>
+        <p>Manage booking transactions and payment states.</p>
+      </div>
+      <div class="searchbar"><span>🔎</span><input placeholder="Search anything..."></div>
+      <div class="topbar-actions">
+        <button class="icon-btn">🔔</button>
+        <div class="profile">
+          <div class="avatar">NB</div>
+          <div>
+            <strong>Admin</strong>
+            <div class="muted" style="font-size:12px">System Manager</div>
+          </div>
+        </div>
+      </div>
+    </div>
+      <section class="card">
+      <div class="section-header"><h2>Booking Management Form</h2><div class="actions"><button class="btn primary">Add</button><button class="btn secondary">Update</button><button class="btn warning">Reset</button><button class="btn danger">Delete</button></div></div>
+      <div class="form-grid three"><div class="field"><label>Booking ID</label><input placeholder="Enter booking id"></div><div class="field"><label>User</label><input placeholder="Enter user"></div><div class="field"><label>Show</label><input placeholder="Enter show"></div><div class="field"><label>Booking DateTime</label><input placeholder="Enter booking datetime"></div><div class="field"><label>Total Amount</label><input placeholder="Enter total amount"></div><div class="field"><label>Payment Status</label><input placeholder="Enter payment status"></div><div class="field"><label>Booking Status</label><input placeholder="Enter booking status"></div></div>
+    </section>
+    <section class="card" style="margin-top:18px;">
+      <div class="toolbar">
+        <div class="section-header" style="margin:0"><h2>Booking Management List</h2></div>
+        <div class="filter-bar"><input placeholder="Filter by user"><input placeholder="Filter by payment"><input placeholder="Filter by date"><button class="btn primary">Search</button></div>
+      </div>
+      <table>
+        <thead><tr><th>Booking ID</th><th>User Name</th><th>Movie</th><th>Show Date</th><th>Show Time</th><th>Total Amount</th><th>Payment Status</th><th>Booking Status</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr><td>BKG-1001</td><td>Pratibha Gurung</td><td>Avatar</td><td>2025-12-21</td><td>10:00 AM</td><td>NPR 1,260</td><td>Paid</td><td>Confirmed</td><td><div class="table-actions"><button class="mini-btn">Edit</button><button class="mini-btn">Delete</button></div></td></tr>
+          <tr><td>BKG-1001</td><td>Pratibha Gurung</td><td>Avatar</td><td>2025-12-21</td><td>10:00 AM</td><td>NPR 1,260</td><td>Paid</td><td>Confirmed</td><td><div class="table-actions"><button class="mini-btn">Edit</button><button class="mini-btn">Delete</button></div></td></tr>
+          <tr><td>BKG-1001</td><td>Pratibha Gurung</td><td>Avatar</td><td>2025-12-21</td><td>10:00 AM</td><td>NPR 1,260</td><td>Paid</td><td>Confirmed</td><td><div class="table-actions"><button class="mini-btn">Edit</button><button class="mini-btn">Delete</button></div></td></tr>
+        </tbody>
+      </table>
+    </section>
+    </main>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

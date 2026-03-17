@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Management - Kumari Cinemas</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">KC</div>
+    <div>
+      <strong>Kumari Cinemas</strong>
+      <small>Movie Ticketing Admin</small>
+    </div>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Main</div>
+    <a class="nav-link" data-nav href="dashboard.html">Dashboard</a>
+    <a class="nav-link" data-nav href="users.html">Users</a>
+    <a class="nav-link" data-nav href="movies.html">Movies</a>
+    <a class="nav-link" data-nav href="theatercityhall.html">TheaterCityHall</a>
+    <a class="nav-link" data-nav href="showtimes.html">Showtimes</a>
+    <a class="nav-link" data-nav href="tickets.html">Tickets</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-title">Operations</div>
+    <a class="nav-link" data-nav href="bookings.html">Bookings</a>
+    <a class="nav-link" data-nav href="pricing.html">Pricing</a>
+    <a class="nav-link" data-nav href="cancellations.html">Cancellations</a>
+    <a class="nav-link" data-nav href="reports.html">Reports</a>
+  </div>
+</aside>
+    <main class="main">
+      <div class="topbar">
+      <div>
+        <h1>Pricing Management</h1>
+        <p>Control base prices and special pricing rules.</p>
+      </div>
+      <div class="searchbar"><span>🔎</span><input placeholder="Search anything..."></div>
+      <div class="topbar-actions">
+        <button class="icon-btn">🔔</button>
+        <div class="profile">
+          <div class="avatar">NB</div>
+          <div>
+            <strong>Admin</strong>
+            <div class="muted" style="font-size:12px">System Manager</div>
+          </div>
+        </div>
+      </div>
+    </div>
+      <section class="card">
+      <div class="section-header"><h2>Pricing Management Form</h2><div class="actions"><button class="btn primary">Add</button><button class="btn secondary">Update</button><button class="btn warning">Reset</button><button class="btn danger">Delete</button></div></div>
+      <div class="form-grid three"><div class="field"><label>Pricing ID</label><input placeholder="Enter pricing id"></div><div class="field"><label>Pricing Type</label><input placeholder="Enter pricing type"></div><div class="field"><label>Multiplier</label><input placeholder="Enter multiplier"></div><div class="field"><label>Base Ticket Price</label><input placeholder="Enter base ticket price"></div><div class="field"><label>Start DateTime</label><input placeholder="Enter start datetime"></div><div class="field"><label>End DateTime</label><input placeholder="Enter end datetime"></div><div class="field"><label>Status</label><input placeholder="Enter status"></div></div>
+    </section>
+    <section class="card" style="margin-top:18px;">
+      <div class="toolbar">
+        <div class="section-header" style="margin:0"><h2>Pricing Management List</h2></div>
+        <div class="filter-bar"><input placeholder="Filter by pricing type"><input placeholder="Filter by active period"><button class="btn primary">Search</button></div>
+      </div>
+      <table>
+        <thead><tr><th>Pricing ID</th><th>Pricing Type</th><th>Multiplier</th><th>Base Ticket Price</th><th>Start DateTime</th><th>End DateTime</th><th>Status</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr><td>PR-01</td><td>Release Week</td><td>1.20</td><td>NPR 350</td><td>2025-12-19 00:00</td><td>2025-12-26 23:59</td><td>Active</td><td><div class="table-actions"><button class="mini-btn">Edit</button><button class="mini-btn">Delete</button></div></td></tr>
+          <tr><td>PR-01</td><td>Release Week</td><td>1.20</td><td>NPR 350</td><td>2025-12-19 00:00</td><td>2025-12-26 23:59</td><td>Active</td><td><div class="table-actions"><button class="mini-btn">Edit</button><button class="mini-btn">Delete</button></div></td></tr>
+          <tr><td>PR-01</td><td>Release Week</td><td>1.20</td><td>NPR 350</td><td>2025-12-19 00:00</td><td>2025-12-26 23:59</td><td>Active</td><td><div class="table-actions"><button class="mini-btn">Edit</button><button class="mini-btn">Delete</button></div></td></tr>
+        </tbody>
+      </table>
+    </section>
+    </main>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
